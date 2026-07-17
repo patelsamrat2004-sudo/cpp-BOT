@@ -14,7 +14,7 @@ prompt = ChatPromptTemplate.from_messages(
 )
 
 #Streamlit framework
-st.title("Shre AI")
+st.title("Sheru AI")
 input_text = st.text_input("Hey, how can I help you ? ")
 
 #Ollama framework along with gemma2:latest LLM Model
